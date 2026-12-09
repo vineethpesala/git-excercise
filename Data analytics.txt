@@ -1,0 +1,11 @@
+Data analytics:
+
+Types of data analytics:
+descriptive:it is used to design the what happen with the data from past with the help of data and make the breif explanation with the data what happned up to now
+
+diagnostic:these people tells us why this happen in the past with help of summarized data provided by the descriptive analytics
+
+predictive:with the halp of data provided by the descriptive analytics the preditive analytics will predict the feature of that data what will happen
+
+prescriptive:with the help of diagnostic data these ill peovide decisions need to take the for growing the market with the help of meachine learning
+
