@@ -1,0 +1,4 @@
+multi threading:
+
+process:it is the program or process that run currently with irrespective of any programs
+thread:it is the process that execute the program with line by line
